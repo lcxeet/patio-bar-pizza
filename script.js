@@ -1,18 +1,18 @@
 
 document.addEventListener("DOMContentLoaded", () => {
   // ELEMENTOS PRINCIPAIS
-  const pageLoader = document.getElementById("pageLoader");
   const header = document.getElementById("header");
   const menuToggle = document.getElementById("menuToggle");
   const nav = document.getElementById("nav");
   const year = document.getElementById("year");
+  const pageLoader = document.getElementById("pageLoader");
 
-  // ANO AUTOMÁTICO
+  // ANO AUTOMÁTICO NO RODAPÉ
   if (year) {
     year.textContent = new Date().getFullYear();
   }
 
-  // CARREGAMENTO ANIMADO
+  // CARREGAMENTO DA PÁGINA
   const hideLoader = () => {
     if (pageLoader) {
       pageLoader.classList.add("loaded");
@@ -20,8 +20,6 @@ document.addEventListener("DOMContentLoaded", () => {
   };
 
   window.addEventListener("load", hideLoader);
-
-  // SEGURANÇA: NÃO DEIXAR O LOADER PRESO
   setTimeout(hideLoader, 2500);
 
   // MENU MOBILE
@@ -46,10 +44,12 @@ document.addEventListener("DOMContentLoaded", () => {
       );
     });
 
+    // FECHAR AO CLICAR EM UM LINK
     nav.querySelectorAll("a").forEach((link) => {
       link.addEventListener("click", closeMenu);
     });
 
+    // FECHAR COM A TECLA ESC
     document.addEventListener("keydown", (event) => {
       if (event.key === "Escape") {
         closeMenu();
@@ -57,7 +57,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // CABEÇALHO DINÂMICO AO ROLAR
+  // CABEÇALHO AO ROLAR A PÁGINA
   const updateHeader = () => {
     if (!header) return;
 
@@ -73,7 +73,19 @@ document.addEventListener("DOMContentLoaded", () => {
   // ANIMAÇÕES DE ENTRADA
   const revealElements = document.querySelectorAll(".reveal");
 
-  if ("IntersectionObserver" in window) {
+  const showAllElements = () => {
+    revealElements.forEach((element) => {
+      element.classList.add("visible");
+    });
+  };
+
+  const reducedMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+  );
+
+  if (reducedMotion.matches) {
+    showAllElements();
+  } else if ("IntersectionObserver" in window) {
     const revealObserver = new IntersectionObserver(
       (entries, observer) => {
         entries.forEach((entry) => {
@@ -93,30 +105,19 @@ document.addEventListener("DOMContentLoaded", () => {
       revealObserver.observe(element);
     });
   } else {
-    revealElements.forEach((element) => {
-      element.classList.add("visible");
-    });
+    showAllElements();
   }
 
-  // ACESSIBILIDADE: MOVIMENTO REDUZIDO
-  const reducedMotion = window.matchMedia(
-    "(prefers-reduced-motion: reduce)"
-  );
-
-  if (reducedMotion.matches) {
-    revealElements.forEach((element) => {
-      element.classList.add("visible");
-    });
-  }
-
-  // ANIMAÇÃO SUAVE NOS LINKS INTERNOS
+  // ROLAGEM SUAVE NOS LINKS INTERNOS
   document.querySelectorAll('a[href^="#"]').forEach((link) => {
     link.addEventListener("click", (event) => {
       const targetId = link.getAttribute("href");
 
       if (!targetId || targetId === "#") return;
 
-      const target = document.querySelector(targetId);
+      const target = document.getElementById(
+        targetId.substring(1)
+      );
 
       if (target) {
         event.preventDefault();
