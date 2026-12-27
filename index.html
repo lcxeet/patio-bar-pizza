@@ -4,9 +4,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#171313">
-  <meta name="description" content="Pátio Bar & Pizza em Realeza-PR. Pizzas, porções e momentos especiais. Faça seu pedido pelo WhatsApp!">
-  <title>Pátio Bar & Pizza | Realeza - PR</title>
+  <meta name="theme-color" content="#100d0c">
+  <meta name="description" content="Pátio Bar & Pizza em Realeza-PR. Pizzas especiais, porções e experiências inesquecíveis. Faça seu pedido pelo WhatsApp!">
+  <title>Pátio Bar & Pizza | Uma experiência de sabor</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,13 +16,23 @@
 </head>
 <body>
 
-  <header class="header">
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-brand">PÁTIO<span>.</span></div>
+    <div class="loader-line"><span></span></div>
+    <p>PREPARANDO SUA EXPERIÊNCIA</p>
+  </div>
+
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="noise-overlay"></div>
+
+  <header class="header" id="header">
     <a href="#inicio" class="logo">
       <span class="logo-icon">P</span>
       <span>PÁTIO <small>BAR & PIZZA</small></span>
     </a>
 
-    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
 
@@ -31,151 +41,289 @@
       <a href="#sobre">Sobre</a>
       <a href="#cardapio">Cardápio</a>
       <a href="#ambiente">Ambiente</a>
-      <a href="#contato" class="nav-button">Faça seu pedido</a>
+      <a href="#contato" class="nav-button">Faça seu pedido <span>↗</span></a>
     </nav>
   </header>
 
   <main>
+
     <section class="hero" id="inicio">
+      <div class="hero-image"></div>
       <div class="hero-overlay"></div>
-      <div class="hero-content">
-        <span class="eyebrow">UMA EXPERIÊNCIA DE SABOR</span>
-        <h1>Momentos especiais<br>merecem uma <em>boa pizza.</em></h1>
-        <p>Pizzas especiais, porções deliciosas e um ambiente perfeito para aproveitar bons momentos.</p>
-        <div class="hero-actions">
-          <a href="https://wa.me/5546999155055?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20um%20pedido." target="_blank" class="btn btn-primary">Peça pelo WhatsApp</a>
-          <a href="#cardapio" class="btn btn-outline">Conheça nosso cardápio</a>
+      <div class="hero-grid"></div>
+
+      <div class="hero-content reveal">
+        <div class="hero-tag">
+          <span class="status-dot"></span>
+          UMA EXPERIÊNCIA DE SABOR
         </div>
+
+        <h1>
+          Momentos especiais<br>
+          merecem uma<br>
+          <em>boa pizza.</em>
+        </h1>
+
+        <p>
+          Pizzas especiais, porções deliciosas e um ambiente perfeito
+          para aproveitar bons momentos.
+        </p>
+
+        <div class="hero-actions">
+          <a href="https://wa.me/5546999155055?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20um%20pedido." target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <span>Peça pelo WhatsApp</span>
+            <span class="btn-arrow">↗</span>
+          </a>
+
+          <a href="#cardapio" class="btn btn-outline">
+            Conheça nosso cardápio
+          </a>
+        </div>
+
         <div class="hero-info">
           <span>📍 Realeza - Paraná</span>
           <span>🍕 Pizzas & Porções</span>
         </div>
       </div>
-      <div class="hero-bottom">PÁTIO BAR & PIZZA</div>
+
+      <div class="hero-side-text">SABOR • EXPERIÊNCIA • MOMENTOS</div>
+
+      <a href="#sobre" class="scroll-indicator">
+        <span>ROLE PARA DESCOBRIR</span>
+        <span class="scroll-line"></span>
+      </a>
+
+      <div class="hero-bottom">
+        <span>PÁTIO BAR & PIZZA</span>
+        <span>REaleza — PR</span>
+      </div>
     </section>
 
     <section class="about section" id="sobre">
-      <div class="about-image">
-        <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=1000&q=85" alt="Pizza artesanal">
+      <div class="about-image reveal">
+        <div class="image-frame">
+          <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=1000&q=85" alt="Pizza artesanal">
+        </div>
+
         <div class="image-label">
+          <span class="label-line"></span>
           <strong>Feito para você</strong>
           <span>Sabor em cada momento</span>
         </div>
+
+        <div class="image-decoration">P.</div>
       </div>
 
-      <div class="about-content">
-        <span class="eyebrow">SEJA BEM-VINDO</span>
-        <h2>Mais que uma refeição,<br><em>um momento especial.</em></h2>
-        <p>No Pátio Bar & Pizza, você encontra uma combinação de sabores, bons momentos e aquele clima especial para reunir amigos e família.</p>
-        <p>Venha aproveitar nossas pizzas, porções e outras opções em um ambiente preparado para receber você.</p>
-        <a href="#contato" class="text-link">Venha nos conhecer <span>→</span></a>
+      <div class="about-content reveal">
+        <span class="eyebrow"><span class="eyebrow-line"></span> SEJA BEM-VINDO</span>
+
+        <h2>
+          Mais que uma refeição,<br>
+          <em>um momento especial.</em>
+        </h2>
+
+        <p>
+          No Pátio Bar & Pizza, você encontra uma combinação de sabores,
+          bons momentos e aquele clima especial para reunir amigos e família.
+        </p>
+
+        <p>
+          Venha aproveitar nossas pizzas, porções e outras opções
+          em um ambiente preparado para receber você.
+        </p>
+
+        <a href="#contato" class="text-link">
+          Venha nos conhecer <span>↗</span>
+        </a>
+
+        <div class="about-signature">PÁTIO BAR & PIZZA</div>
       </div>
     </section>
 
     <section class="menu-section section" id="cardapio">
-      <div class="section-heading">
-        <span class="eyebrow">SABORES QUE CONQUISTAM</span>
+      <div class="section-heading reveal">
+        <span class="eyebrow"><span class="eyebrow-line"></span> SABORES QUE CONQUISTAM</span>
         <h2>Nosso <em>cardápio</em></h2>
         <p>Uma seleção para deixar seu momento ainda mais gostoso.</p>
       </div>
 
       <div class="menu-grid">
-        <article class="menu-card">
-          <img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&w=800&q=85" alt="Pizza salgada">
-          <div class="menu-card-content">
+
+        <article class="menu-card reveal">
+          <div class="menu-card-image">
+            <img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&w=800&q=85" alt="Pizza salgada" loading="lazy">
             <span class="menu-number">01</span>
+            <span class="menu-image-overlay"></span>
+          </div>
+          <div class="menu-card-content">
+            <span class="card-category">TRADIÇÃO & SABOR</span>
             <h3>Pizzas Salgadas</h3>
             <p>Sabores variados para todos os gostos, preparados para tornar sua experiência especial.</p>
-            <a href="https://wa.me/5546999155055?text=Ol%C3%A1!%20Quero%20conhecer%20as%20pizzas%20salgadas." target="_blank">Consultar sabores <span>→</span></a>
+            <a href="https://wa.me/5546999155055?text=Ol%C3%A1!%20Quero%20conhecer%20as%20pizzas%20salgadas." target="_blank" rel="noopener noreferrer">
+              Consultar sabores <span>↗</span>
+            </a>
           </div>
         </article>
 
-        <article class="menu-card">
-          <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=85" alt="Pizza especial">
-          <div class="menu-card-content">
+        <article class="menu-card reveal">
+          <div class="menu-card-image">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=85" alt="Pizza especial" loading="lazy">
             <span class="menu-number">02</span>
+            <span class="menu-image-overlay"></span>
+          </div>
+          <div class="menu-card-content">
+            <span class="card-category">CRIAÇÕES ESPECIAIS</span>
             <h3>Pizzas Especiais</h3>
             <p>Descubra combinações especiais como Osaka, Tóquio e Texas Ribs.</p>
-            <a href="https://wa.me/5546999155055?text=Ol%C3%A1!%20Quero%20conhecer%20as%20pizzas%20especiais." target="_blank">Consultar sabores <span>→</span></a>
+            <a href="https://wa.me/5546999155055?text=Ol%C3%A1!%20Quero%20conhecer%20as%20pizzas%20especiais." target="_blank" rel="noopener noreferrer">
+              Consultar sabores <span>↗</span>
+            </a>
           </div>
         </article>
 
-        <article class="menu-card">
-          <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=800&q=85" alt="Pizza doce">
-          <div class="menu-card-content">
+        <article class="menu-card reveal">
+          <div class="menu-card-image">
+            <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=800&q=85" alt="Pizza doce" loading="lazy">
             <span class="menu-number">03</span>
+            <span class="menu-image-overlay"></span>
+          </div>
+          <div class="menu-card-content">
+            <span class="card-category">UM TOQUE ESPECIAL</span>
             <h3>Pizzas Doces</h3>
             <p>Uma opção deliciosa para finalizar sua experiência com um toque especial.</p>
-            <a href="https://wa.me/5546999155055?text=Ol%C3%A1!%20Quero%20conhecer%20as%20pizzas%20doces." target="_blank">Consultar sabores <span>→</span></a>
+            <a href="https://wa.me/5546999155055?text=Ol%C3%A1!%20Quero%20conhecer%20as%20pizzas%20doces." target="_blank" rel="noopener noreferrer">
+              Consultar sabores <span>↗</span>
+            </a>
           </div>
         </article>
 
-        <article class="menu-card">
-          <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=85" alt="Porções e petiscos">
-          <div class="menu-card-content">
+        <article class="menu-card reveal">
+          <div class="menu-card-image">
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=85" alt="Porções e petiscos" loading="lazy">
             <span class="menu-number">04</span>
+            <span class="menu-image-overlay"></span>
+          </div>
+          <div class="menu-card-content">
+            <span class="card-category">PARA COMPARTILHAR</span>
             <h3>Porções & Petiscos</h3>
             <p>Opções para compartilhar e aproveitar ainda mais a companhia de quem você gosta.</p>
-            <a href="https://wa.me/5546999155055?text=Ol%C3%A1!%20Quero%20conhecer%20as%20por%C3%A7%C3%B5es." target="_blank">Consultar opções <span>→</span></a>
+            <a href="https://wa.me/5546999155055?text=Ol%C3%A1!%20Quero%20conhecer%20as%20por%C3%A7%C3%B5es." target="_blank" rel="noopener noreferrer">
+              Consultar opções <span>↗</span>
+            </a>
           </div>
         </article>
 
-        <article class="menu-card">
-          <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=85" alt="Prato executivo">
-          <div class="menu-card-content">
+        <article class="menu-card reveal">
+          <div class="menu-card-image">
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=85" alt="Prato executivo" loading="lazy">
             <span class="menu-number">05</span>
+            <span class="menu-image-overlay"></span>
+          </div>
+          <div class="menu-card-content">
+            <span class="card-category">SABOR NO SEU DIA</span>
             <h3>Pratos Executivos</h3>
             <p>Alternativas para quem procura uma refeição saborosa.</p>
-            <a href="https://wa.me/5546999155055?text=Ol%C3%A1!%20Quero%20consultar%20os%20pratos%20executivos." target="_blank">Consultar opções <span>→</span></a>
+            <a href="https://wa.me/5546999155055?text=Ol%C3%A1!%20Quero%20consultar%20os%20pratos%20executivos." target="_blank" rel="noopener noreferrer">
+              Consultar opções <span>↗</span>
+            </a>
           </div>
         </article>
+
       </div>
 
-      <p class="menu-note">Para consultar sabores disponíveis, preços e opções do dia, fale diretamente pelo WhatsApp.</p>
+      <p class="menu-note reveal">
+        Para consultar sabores disponíveis, preços e opções do dia,
+        fale diretamente pelo WhatsApp.
+      </p>
     </section>
 
     <section class="highlight">
-      <div class="highlight-content">
-        <span class="eyebrow">SEU PRÓXIMO MOMENTO FAVORITO</span>
-        <h2>Boa comida.<br>Boas companhias.<br><em>Boas histórias.</em></h2>
-        <a href="https://wa.me/5546999155055?text=Ol%C3%A1!%20Gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" class="btn btn-primary">Fale com a gente</a>
+      <div class="highlight-image"></div>
+      <div class="highlight-overlay"></div>
+      <div class="highlight-content reveal">
+        <span class="eyebrow"><span class="eyebrow-line"></span> SEU PRÓXIMO MOMENTO FAVORITO</span>
+
+        <h2>
+          Boa comida.<br>
+          Boas companhias.<br>
+          <em>Boas histórias.</em>
+        </h2>
+
+        <p>Os melhores momentos merecem sabores especiais.</p>
+
+        <a href="https://wa.me/5546999155055?text=Ol%C3%A1!%20Gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          <span>Fale com a gente</span>
+          <span class="btn-arrow">↗</span>
+        </a>
       </div>
     </section>
 
     <section class="environment section" id="ambiente">
-      <div class="section-heading">
-        <span class="eyebrow">UM LUGAR PARA APROVEITAR</span>
+      <div class="section-heading reveal">
+        <span class="eyebrow"><span class="eyebrow-line"></span> UM LUGAR PARA APROVEITAR</span>
         <h2>Venha viver essa <em>experiência.</em></h2>
         <p>Um espaço para reunir pessoas e aproveitar bons momentos.</p>
       </div>
 
       <div class="gallery">
-        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=85" alt="Ambiente de restaurante">
-        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1000&q=85" alt="Mesa de restaurante">
-        <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1000&q=85" alt="Interior de restaurante">
+        <div class="gallery-item gallery-large reveal">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=85" alt="Ambiente de restaurante" loading="lazy">
+          <span class="gallery-caption">BONS MOMENTOS</span>
+        </div>
+
+        <div class="gallery-item reveal">
+          <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1000&q=85" alt="Mesa de restaurante" loading="lazy">
+          <span class="gallery-caption">BOAS COMPANHIAS</span>
+        </div>
+
+        <div class="gallery-item reveal">
+          <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1000&q=85" alt="Interior de restaurante" loading="lazy">
+          <span class="gallery-caption">EXPERIÊNCIA PÁTIO</span>
+        </div>
       </div>
     </section>
 
     <section class="contact section" id="contato">
-      <div class="contact-content">
-        <span class="eyebrow">ESTAMOS ESPERANDO VOCÊ</span>
-        <h2>Seu próximo pedido<br>começa <em>aqui.</em></h2>
-        <p>Entre em contato para consultar nosso cardápio, disponibilidade e fazer seu pedido.</p>
-        <a href="https://wa.me/5546999155055?text=Ol%C3%A1!%20Vim%20pelo%20site%20do%20P%C3%A1tio%20Bar%20%26%20Pizza." target="_blank" class="btn btn-primary">Falar pelo WhatsApp</a>
+      <div class="contact-glow"></div>
+
+      <div class="contact-content reveal">
+        <span class="eyebrow"><span class="eyebrow-line"></span> ESTAMOS ESPERANDO VOCÊ</span>
+
+        <h2>
+          Seu próximo pedido<br>
+          começa <em>aqui.</em>
+        </h2>
+
+        <p>
+          Entre em contato para consultar nosso cardápio,
+          disponibilidade e fazer seu pedido.
+        </p>
+
+        <a href="https://wa.me/5546999155055?text=Ol%C3%A1!%20Vim%20pelo%20site%20do%20P%C3%A1tio%20Bar%20%26%20Pizza." target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          <span>Falar pelo WhatsApp</span>
+          <span class="btn-arrow">↗</span>
+        </a>
       </div>
 
-      <div class="contact-details">
+      <div class="contact-details reveal">
+
         <div class="detail-item">
-          <span class="detail-icon">📍</span>
+          <span class="detail-icon">⌖</span>
           <div>
             <h3>Endereço</h3>
-            <p>Av. Edmundo Gaievski, 1879<br>Cidade Universitária, Realeza - PR<br>CEP 85770-000</p>
-            <a href="https://www.google.com/maps/search/?api=1&query=Av.+Edmundo+Gaievski%2C+1879%2C+Realeza%2C+PR" target="_blank">Ver localização →</a>
+            <p>
+              Av. Edmundo Gaievski, 1879<br>
+              Cidade Universitária, Realeza - PR<br>
+              CEP 85770-000
+            </p>
+            <a href="https://www.google.com/maps/search/?api=1&query=Av.+Edmundo+Gaievski%2C+1879%2C+Realeza%2C+PR" target="_blank" rel="noopener noreferrer">
+              Ver localização ↗
+            </a>
           </div>
         </div>
 
         <div class="detail-item">
-          <span class="detail-icon">🕒</span>
+          <span class="detail-icon">◷</span>
           <div>
             <h3>Funcionamento</h3>
             <p>Quarta a domingo<br>A partir das 18h30</p>
@@ -184,15 +332,19 @@
         </div>
 
         <div class="detail-item">
-          <span class="detail-icon">🍕</span>
+          <span class="detail-icon">✳</span>
           <div>
             <h3>Pedidos e informações</h3>
             <p>Atendimento pelo WhatsApp</p>
-            <a href="https://wa.me/5546999155055" target="_blank">Iniciar conversa →</a>
+            <a href="https://wa.me/5546999155055" target="_blank" rel="noopener noreferrer">
+              Iniciar conversa ↗
+            </a>
           </div>
         </div>
+
       </div>
     </section>
+
   </main>
 
   <footer class="footer">
@@ -200,19 +352,23 @@
       <span class="logo-icon">P</span>
       <span>PÁTIO <small>BAR & PIZZA</small></span>
     </a>
+
     <p>Sabores especiais e bons momentos em Realeza - PR.</p>
+
     <div class="footer-line"></div>
+
     <span>© <span id="year"></span> Pátio Bar & Pizza. Todos os direitos reservados.</span>
+
     <span class="made">Site demonstrativo</span>
   </footer>
 
-  <a href="https://wa.me/5546999155055?text=Ol%C3%A1!%20Vim%20pelo%20site%20do%20P%C3%A1tio%20Bar%20%26%20Pizza." target="_blank" class="whatsapp-float" aria-label="Conversar pelo WhatsApp">
+  <a href="https://wa.me/5546999155055?text=Ol%C3%A1!%20Vim%20pelo%20site%20do%20P%C3%A1tio%20Bar%20%26%20Pizza." target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Conversar pelo WhatsApp">
     <svg viewBox="0 0 32 32" aria-hidden="true">
       <path fill="currentColor" d="M16.01 3C8.84 3 3.01 8.81 3.01 15.96c0 2.28.6 4.51 1.74 6.47L3 29l6.75-1.77a13.06 13.06 0 0 0 6.25 1.59h.01c7.16 0 13-5.81 13-12.96 0-3.47-1.35-6.73-3.82-9.18A12.93 12.93 0 0 0 16.01 3zm0 23.63h-.01c-1.94 0-3.84-.52-5.49-1.51l-.39-.23-4.01 1.05 1.07-3.89-.25-.4a10.74 10.74 0 0 1-1.65-5.69C5.28 10.04 10.1 5.23 16.01 5.23c2.87 0 5.57 1.12 7.6 3.15a10.66 10.66 0 0 1 3.15 7.59c0 5.87-4.84 10.66-10.75 10.66zm5.9-8c-.32-.16-1.9-.94-2.2-1.04-.29-.11-.51-.16-.72.16-.22.32-.83 1.04-1.02 1.26-.19.21-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.58-.95-.84-1.59-1.88-1.78-2.2-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.11-.21.05-.4-.03-.56-.08-.16-.72-1.74-.99-2.38-.26-.62-.53-.54-.72-.55l-.62-.01c-.21 0-.56.08-.86.4-.3.32-1.13 1.1-1.13 2.68 0 1.58 1.16 3.11 1.32 3.33.16.21 2.28 3.47 5.53 4.87.77.33 1.37.53 1.84.67.77.24 1.47.2 2.02.12.62-.09 1.9-.78 2.17-1.53.27-.75.27-1.39.19-1.53-.08-.13-.29-.21-.61-.37z"/>
     </svg>
+    <span class="whatsapp-tooltip">Faça seu pedido</span>
   </a>
 
   <script src="script.js"></script>
 </body>
 </html>
-
